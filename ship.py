@@ -2,9 +2,10 @@ import pygame
 
 class Ship():
 
-    def __init__(self,screen):
+    def __init__(self,screen):#这就是python里的构造函数
+        #显示的self实例引用,相当于 this 指针,Python 要求在定义实例方法时必须显式传入 self 作为第一个参数。
         """初始化飞船并设置其初始位置"""
-        self.screen=screen
+        self.screen=screen#Python 不需要提前在类定义顶部声明变量类型或名称，赋值即创建。通过self.xxx=..动态绑定实现属性声明和赋值
 
         #加载飞船图像并获取其外接矩形
         self.image=pygame.image.load('images/ship1.bmp')

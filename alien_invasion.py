@@ -1,7 +1,7 @@
 # 这是一个基于pygame的游戏
 import sys#导入sys模块以便退出程序
 import pygame#导入pygame获得所需要的功能
-from settings import Settings
+from settings import Settings#模块化,Python 的每个 .py 文件都是一个独立的命名空间
 from ship import Ship
 
 #游戏名为外星人入侵
@@ -21,7 +21,7 @@ def run_game():
     pygame.display.set_caption("Alien Invasion")#设置窗口标题
 
     #创建一个飞船
-    ship = Ship(screen)
+    ship = Ship(screen)#组合,创建对象依赖于surface对象
 
 
     #设置背景色
